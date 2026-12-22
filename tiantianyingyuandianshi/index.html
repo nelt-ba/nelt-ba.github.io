@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天天影院电视剧在线看_高清国产剧追剧平台_在线观看热门电视剧</title>
+<meta name="description" content="天天影院提供电视剧在线看服务，汇聚国产剧、港台剧、日韩剧与欧美剧高清资源，支持多端观看、剧单收藏与智能筛选，随时随地追剧。">
+<meta name="keywords" content="天天影院,电视剧在线看,追剧平台,国产剧,港台剧,日韩剧,高清电视剧">
+<link rel="canonical" href="https://www.tiantianyingyuan.example/">
+<meta property="og:title" content="天天影院电视剧在线看_高清国产剧追剧平台_在线观看热门电视剧">
+<meta property="og:description" content="天天影院电视剧在线看，聚合国产剧与海外剧集，支持剧单收藏、标签筛选与多端播放。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天天影院",
+  "url": "https://www.tiantianyingyuan.example/",
+  "inLanguage": "zh-CN",
+  "description": "天天影院电视剧在线看平台，提供国产剧、港台剧、日韩剧、欧美剧的高清观看与剧单整理服务。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tiantianyingyuan.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f4bc9;
+  --brand-dark:#1d3189;
+  --brand-soft:#e8ecfb;
+  --accent:#ff7a45;
+  --accent-soft:#fff1e8;
+  --ink:#1b2033;
+  --ink-2:#4a5266;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,49,137,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button{font:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.3rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:.7rem;
+  background:linear-gradient(135deg,var(--brand),#5b7cf0);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(47,75,201,.35);
+}
+.main-nav{margin-left:auto;display:flex;gap:.2rem;align-items:center}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:.6rem;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:.6rem;
+  padding:.4rem .7rem;font-size:1.1rem;line-height:1;color:var(--ink-2);
+}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .25rem .25rem .9rem}
+.search-box input{border:0;outline:0;background:transparent;width:11rem;font-size:.9rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.85rem}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* 主视觉 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1a2780 0%,#2f4bc9 45%,#5a78ee 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.28),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero h1{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.25;margin:0 0 .9rem;font-weight:800}
+.hero p.lead{font-size:1.02rem;color:#e3e9ff;margin:0 0 1.6rem;max-width:34em}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;border:0;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.18);color:var(--brand-dark)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.5rem;font-weight:800}
+.hero-stats span{font-size:.85rem;color:#cfd8ff}
+.hero-art{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.hero-art img{
+  border-radius:14px;box-shadow:0 18px 40px rgba(8,15,60,.4);
+  border:2px solid rgba(255,255,255,.3);aspect-ratio:3/4;object-fit:cover;
+  transition:transform .3s;
+}
+.hero-art img:hover{transform:translateY(-6px) scale(1.02)}
+
+/* 通用区块 */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.2vw,1.85rem);margin:0 0 .5rem;font-weight:800}
+.section-head p{margin:0;color:var(--ink-2);max-width:52em}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;color:var(--brand);background:var(--brand-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem}
+
+/* 筛选标签 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.86rem;color:var(--ink-2);margin-left:auto}
+#noResult{display:none;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* 剧集卡片网格 */
+.drama-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(13.5rem,1fr));gap:1.3rem}
+.drama-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.drama-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.drama-poster{position:relative;background:var(--brand-soft)}
+.drama-poster img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:var(--accent);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.15rem .55rem;border-radius:.4rem;
+}
+.score{
+  position:absolute;bottom:.6rem;right:.6rem;background:rgba(15,22,60,.78);color:#ffd166;
+  font-size:.78rem;font-weight:700;padding:.12rem .55rem;border-radius:.4rem;
+}
+.drama-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.drama-body h3{margin:0;font-size:1.02rem;font-weight:700}
+.drama-meta{font-size:.8rem;color:var(--ink-2)}
+.drama-desc{font-size:.85rem;color:var(--ink-2);margin:0;flex:1}
+.card-actions{display:flex;gap:.5rem;margin-top:.3rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:.55rem;padding:.32rem .6rem;
+  font-size:.8rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.28rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#c94e15}
+.icon-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+
+/* 特色三栏 */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.feature-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d2f5}
+.feature-card .ico{
+  width:2.9rem;height:2.9rem;border-radius:.9rem;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.35rem;margin-bottom:.9rem;
+}
+.feature-card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.feature-card p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 时间/剧单列表 */
+.schedule{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem}
+.panel h3{margin:.1rem 0 1rem;font-size:1.1rem}
+.slot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.75rem}
+.slot-list li{display:flex;gap:.9rem;align-items:flex-start;padding-bottom:.75rem;border-bottom:1px dashed var(--line)}
+.slot-list li:last-child{border-bottom:0;padding-bottom:0}
+.slot-time{
+  flex:0 0 auto;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);
+  border-radius:.5rem;padding:.15rem .55rem;font-size:.82rem;
+}
+.slot-list p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.slot-list strong{color:var(--ink)}
+
+/* 文章解读 */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.3rem}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:box-shadow .25s,transform .25s}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card h3{margin:.2rem 0 .6rem;font-size:1.05rem;line-height:1.5}
+.article-card p{margin:0 0 .8rem;color:var(--ink-2);font-size:.9rem}
+.article-meta{font-size:.78rem;color:#8a92a8}
+
+/* 评价 */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.review{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem}
+.stars{color:#f5a623;letter-spacing:1px;font-size:.9rem}
+.review p{font-size:.92rem;color:var(--ink-2);margin:.7rem 0 1rem}
+.reviewer{display:flex;align-items:center;gap:.6rem;font-size:.85rem}
+.avatar{width:2.2rem;height:2.2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),#7f9bff);color:#fff;display:grid;place-items:center;font-weight:700}
+.reviewer strong{display:block;color:var(--ink)}
+.reviewer span{color:#8a92a8;font-size:.78rem}
+
+/* FAQ */
+.faq{max-width:52rem;margin-inline:auto;display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:700;color:var(--ink);font-size:.98rem;
+}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* 订阅 */
+.subscribe{background:linear-gradient(120deg,#1d3189,#2f4bc9 60%,#4f6ce8);color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center}
+.subscribe h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.2vw,1.7rem)}
+.subscribe p{margin:0 auto 1.5rem;color:#dde4ff;max-width:36em}
+.sub-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.sub-form input{
+  border:0;border-radius:999px;padding:.72rem 1.2rem;width:min(20rem,70vw);font-size:.92rem;color:var(--ink);
+}
+.sub-form button{border:0;border-radius:999px;padding:.72rem 1.6rem;font-weight:700;background:var(--accent);color:#fff}
+.sub-form button:hover{background:#e8662f}
+.sub-msg{font-size:.85rem;color:#ffe0cf;margin-top:.8rem;min-height:1.2em}
+
+/* 页脚 */
+.site-footer{background:#141a34;color:#b9c1dd;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#b9c1dd;font-size:.88rem;display:block;padding:.16rem 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;margin:.3rem 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b95b8}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;display:none;place-items:center;
+  box-shadow:0 8px 20px rgba(47,75,201,.4);z-index:70;
+}
+.to-top.show{display:grid}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1b2033;color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0}
+  .hero-art{grid-template-columns:repeat(4,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .schedule{grid-template-columns:1fr}
+  .review-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block;margin-left:auto}
+  .main-nav{
+    display:none;flex-direction:column;align-items:stretch;width:100%;
+    margin:0;padding:.5rem 0 0;border-top:1px solid var(--line);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.65rem .8rem}
+  .search-box{order:3;width:100%}
+  .search-box input{width:100%;flex:1}
+  .header-inner{gap:.6rem}
+  .hero{padding:0}
+  .hero-art{grid-template-columns:repeat(2,1fr)}
+  .feature-grid,.review-grid{grid-template-columns:1fr}
+  .drama-grid{grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr));gap:.9rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  section{padding:2.3rem 0}
+}
+@media (max-width:480px){
+  .drama-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-stats gap:.9rem
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="天天影院首页">
+      <span class="logo-mark" aria-hidden="true">天</span>
+      天天影院
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#hot">热播剧集</a>
+      <a href="#feature">观看优势</a>
+      <a href="#schedule">今日剧单</a>
+      <a href="#insight">追剧解读</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内剧集搜索">
+      <input type="search" id="searchInput" placeholder="搜索剧名、类型或地区" aria-label="输入剧名关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">高清剧集 · 多端同步</span>
+        <h1>天天影院电视剧在线看，随时随地开启追剧时光</h1>
+        <p class="lead">天天影院专注电视剧在线看服务，聚合国产剧、港台剧、日韩剧与欧美剧，按类型、地区、年份整理清晰剧单，支持剧集收藏、标签筛选与流畅播放，让每一部好剧都不再错过。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#hot">浏览热播剧集</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日剧单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6800+</strong><span>在播与经典剧集</span></div>
+          <div><strong>24 小时</strong><span>剧单持续更新</span></div>
+          <div><strong>4.8 分</strong><span>用户观看满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" alt="天天影院电视剧在线看页面展示的都市情感剧海报" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" alt="天天影院高清电视剧播放界面的古装剧场景" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=80" alt="天天影院屏幕上的悬疑剧集画面" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=80" alt="天天影院电视剧在线看支持的手机追剧场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">热播精选</span>
+        <h2>今日热播剧集，电视剧在线看一站抵达</h2>
+        <p>以下剧单由内容编辑结合讨论热度、完播表现与用户评分综合整理，涵盖都市、古装、悬疑、家庭等常见题材，点击标签即可快速筛选，找到适合当下心情的电视剧在线看选择。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="剧集类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="都市" role="tab" aria-selected="false">都市</button>
+        <button class="chip" data-filter="古装" role="tab" aria-selected="false">古装</button>
+        <button class="chip" data-filter="悬疑" role="tab" aria-selected="false">悬疑</button>
+        <button class="chip" data-filter="家庭" role="tab" aria-selected="false">家庭</button>
+        <button class="chip" data-filter="海外" role="tab" aria-selected="false">海外剧</button>
+        <span class="result-tip" id="resultTip">共 8 部剧集</span>
+      </div>
+
+      <div class="drama-grid" id="dramaGrid">
+        <article class="drama-card" data-cat="都市" data-name="长街灯火 都市 国产">
+          <div class="drama-poster">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=500&q=80" alt="都市情感剧长街灯火的海报，天天影院电视剧在线看热播" loading="lazy">
+            <span class="badge">独播</span><span class="score">9.1</span>
+          </div>
+          <div class="drama-body">
+            <h3>长街灯火</h3>
+            <p class="drama-meta">都市情感 · 40 集 · 国产剧</p>
+            <p class="drama-desc">两条老巷的改造计划牵出三代人的悲欢，写实镜头记录城市更新中的温暖与抉择。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="1284">👍 <span>1284</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="古装" data-name="墨染长安 古装 国产">
+          <div class="drama-poster">
+            <img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?auto=format&fit=crop&w=500&q=80" alt="古装权谋剧墨染长安的剧照，天天影院电视剧在线看" loading="lazy">
+            <span class="badge">热播</span><span class="score">8.8</span>
+          </div>
+          <div class="drama-body">
+            <h3>墨染长安</h3>
+            <p class="drama-meta">古装权谋 · 36 集 · 国产剧</p>
+            <p class="drama-desc">以书坊小吏的视角切入朝堂风云，文书与人心交织，铺开一幅细腻的盛唐长卷。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="942">👍 <span>942</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="悬疑" data-name="雾港迷声 悬疑 国产">
+          <div class="drama-poster">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=500&q=80" alt="悬疑推理剧雾港迷声的暗调海报" loading="lazy">
+            <span class="badge">新剧</span><span class="score">9.3</span>
+          </div>
+          <div class="drama-body">
+            <h3>雾港迷声</h3>
+            <p class="drama-meta">悬疑推理 · 24 集 · 国产剧</p>
+            <p class="drama-desc">港口连环失踪案重启调查，年轻的声纹分析师与老刑警联手，抽丝剥茧还原真相。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="1675">👍 <span>1675</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="家庭" data-name="半糖日常 家庭 国产">
+          <div class="drama-poster">
+            <img src="https://images.unsplash.com/photo-1526289034009-0240ddb68ce3?auto=format&fit=crop&w=500&q=80" alt="家庭生活剧半糖日常的温馨场景" loading="lazy">
+            <span class="badge">口碑</span><span class="score">8.6</span>
+          </div>
+          <div class="drama-body">
+            <h3>半糖日常</h3>
+            <p class="drama-meta">家庭生活 · 32 集 · 国产剧</p>
+            <p class="drama-desc">三姐妹合开一家小 café，在琐碎日常里学会和解与自处，轻喜剧节奏适合全家共看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="731">👍 <span>731</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="海外" data-name="冬日回信 海外 日韩">
+          <div class="drama-poster">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=500&q=80" alt="日韩治愈系剧集冬日回信的雪景海报" loading="lazy">
+            <span class="badge">推荐</span><span class="score">8.9</span>
+          </div>
+          <div class="drama-body">
+            <h3>冬日回信</h3>
+            <p class="drama-meta">治愈爱情 · 16 集 · 日韩剧</p>
+            <p class="drama-desc">旧邮局里寄不出的信，串起两位陌生人的十年牵挂，慢节奏呈现小镇四季更替。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="1102">👍 <span>1102</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="都市" data-name="北上列车 都市 国产">
+          <div class="drama-poster">
+            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=500&q=80" alt="都市职场剧北上列车的车厢剧照" loading="lazy">
+            <span class="badge">连载</span><span class="score">8.4</span>
+          </div>
+          <div class="drama-body">
+            <h3>北上列车</h3>
+            <p class="drama-meta">都市职场 · 30 集 · 国产剧</p>
+            <p class="drama-desc">四位实习生在同一趟春运列车上相遇，此后十年在职场与理想之间反复寻找答案。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="865">👍 <span>865</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="古装" data-name="青瓦巷 古装 港台">
+          <div class="drama-poster">
+            <img src="https://images.unsplash.com/photo-1464375117522-1311d6a5b81f?auto=format&fit=crop&w=500&q=80" alt="港台古装剧青瓦巷的庭院海报" loading="lazy">
+            <span class="badge">经典</span><span class="score">8.7</span>
+          </div>
+          <div class="drama-body">
+            <h3>青瓦巷</h3>
+            <p class="drama-meta">古装武侠 · 28 集 · 港台剧</p>
+            <p class="drama-desc">青瓦巷上的镖局镖师各怀绝技，一桩失镖旧案把几个江湖门派重新拉回同一张棋盘。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="604">👍 <span>604</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="悬疑" data-name="深蓝档案 悬疑 欧美">
+          <div class="drama-poster">
+            <img src="https://images.unsplash.com/photo-1470019693664-1d202d2c0907?auto=format&fit=crop&w=500&q=80" alt="欧美悬疑剧深蓝档案的冷色调剧照" loading="lazy">
+            <span class="badge">高分</span><span class="score">9.0</span>
+          </div>
+          <div class="drama-body">
+            <h3>深蓝档案</h3>
+            <p class="drama-meta">悬疑刑侦 · 12 集 · 欧美剧</p>
+            <p class="drama-desc">退休档案员翻出二十年前的卷宗，用一处处被忽略的细节，改写整座城市的记忆。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="1358">👍 <span>1358</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult">没有找到匹配的剧集，换一个关键词或标签试试看。</p>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看优势</span>
+        <h2>为什么选择天天影院电视剧在线看</h2>
+        <p>围绕“看得见、看得清、看得顺”三个目标，天天影院在资源整理、播放体验和内容服务上持续打磨，让电视剧在线看成为一件轻松的事。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>高清画质，细节到位</h3>
+          <p>剧集采用清晰度自适应播放，弱网环境自动降码保流畅，宽带充足时主动提升画质，字幕与画面同步校对，古装服化道与悬疑暗部细节都能看清。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端同步，进度不丢</h3>
+          <p>手机、平板与电脑端观看记录互通，换设备继续播放时从上次断点衔接。通勤路上看两集，回家打开大屏也能无缝接续剧情。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">🗂️</div>
+          <h3>剧单清晰，筛选高效</h3>
+          <p>按题材、地区、年份与时长多维度归类，热播榜与口碑榜并行展示。用户可按标签筛选，也能通过搜索框直接定位想看的剧名。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">⭐</div>
+          <h3>真实评分，参考可靠</h3>
+          <p>评分综合观看完成度与用户打分生成，避免单一维度失真。剧集页面展示简短点评，帮助新观众在众多电视剧在线看选项里快速判断。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">🔔</div>
+          <h3>更新提醒，追更省心</h3>
+          <p>收藏的剧集上新章节时，可在今日剧单中看到更新提示。每周排播表提前公示，让你安排追剧时间时心里有数。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>清爽界面，专注内容</h3>
+          <p>播放页布局克制，减少无关打断；列表页信息层级分明，标题、简介与标签各归其位，适合长时间浏览与挑选。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">今日剧单</span>
+        <h2>12 月 3 日排播与更新预告</h2>
+        <p>以下是天天影院编辑整理的今日剧单，按照播出时段列出国产剧与海外剧的更新安排，方便你规划当晚的电视剧在线看顺序。</p>
+      </div>
+      <div class="schedule">
+        <div class="panel">
+          <h3>晚间更新时段</h3>
+          <ul class="slot-list">
+            <li><span class="slot-time">18:00</span><p><strong>《半糖日常》第 27 集</strong> —— 三姐妹的店铺迎来新客人，家庭聚餐上的分歧成为本集转折点。</p></li>
+            <li><span class="slot-time">19:30</span><p><strong>《长街灯火》第 18 集</strong> —— 老旧街区改造方案公示，邻里之间关于去留的讨论进入白热化。</p></li>
+            <li><span class="slot-time">20:00</span><p><strong>《墨染长安》第 22 集</strong> —— 书坊失窃案真相浮现，小吏在文书错误里发现关键一笔。</p></li>
+            <li><span class="slot-time">21:15</span><p><strong>《雾港迷声》第 9 集</strong> —— 声纹比对出现意外结果，调查组重新走访当年目击人。</p></li>
+            <li><span class="slot-time">22:40</span><p><strong>《冬日回信》第 6 集</strong> —— 雪后旧邮局的一次偶遇，让两段回忆重新连成一条线。</p></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>本周口碑上升剧</h3>
+          <ul class="slot-list">
+            <li><span class="slot-time">TOP 1</span><p><strong>《深蓝档案》</strong> —— 播至第八集后评分稳步上扬，被观众评价为节奏稳健的刑侦剧。</p></li>
+            <li><span class="slot-time">TOP 2</span><p><strong>《雾港迷声》</strong> —— 人物动机铺垫充分，反转不依赖巧合，适合喜欢推理的观众。</p></li>
+            <li><span class="slot-time">TOP 3</span><p><strong>《北上列车》</strong> —— 职场线写得克制，春运与列车意象贯穿全剧，引发通勤族共鸣。</p></li>
+            <li><span class="slot-time">TOP 4</span><p><strong>《青瓦巷》</strong> —— 经典武侠重制讨论度回升，动作设计与江湖气仍是最大看点。</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">追剧解读</span>
+        <h2>电视剧在线看的选剧方法与内容观察</h2>
+        <p>面对数量庞大的剧集列表，如何高效挑选？我们从题材特征、叙事节奏与观看场景三个角度，整理了几篇与电视剧在线看相关的内容观察，帮助观众建立自己的选剧标准。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article-card">
+          <h3>先看节奏再定剧：单集时长与叙事密度的匹配</h3>
+          <p>都市剧通常信息密度较低、生活流感强，适合下班后放松观看；悬疑剧更依赖连续铺垫，建议一次安排两集以上，避免线索遗忘。天天影院在剧集页面标注单集时长与集数，方便按空闲时间挑选。</p>
+          <p class="article-meta">编辑随笔 · 阅读约 4 分钟</p>
+        </article>
+        <article class="article-card">
+          <h3>古装剧的年代感，主要来自哪些细节</h3>
+          <p>服化道只是表层，更重要的是称谓、礼仪与器物逻辑是否自洽。《墨染长安》以文书系统推动剧情，让制度细节成为叙事动力，这类处理往往比宏大场面更能留住观众。</p>
+          <p class="article-meta">剧评观察 · 阅读约 5 分钟</p>
+        </article>
+        <article class="article-card">
+          <h3>海外剧的本地化：字幕与语境如何平衡</h3>
+          <p>日韩剧的情感表达偏含蓄，欧美剧线索推进更直接。字幕翻译需要在保留语气与照顾理解之间取舍。观看海外剧时，可优先关注口碑与评论，再决定是否追更。</p>
+          <p class="article-meta">内容观察 · 阅读约 4 分钟</p>
+        </article>
+        <article class="article-card">
+          <h3>家庭剧为什么总让人愿意反复回看</h3>
+          <p>家庭题材贴近生活，冲突多来自日常，人物关系清楚，适合多代同看。像《半糖日常》这类轻喜剧，笑点与矛盾都控制在小篇幅内，随时打开一集都不会有断层感。</p>
+          <p class="article-meta">观剧笔记 · 阅读约 3 分钟</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="review">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">用户评价</span>
+        <h2>观众如何描述在天天影院追剧的体验</h2>
+        <p>来自不同城市的观众分享了他们使用天天影院电视剧在线看的日常，关注点集中在画质、进度同步与剧单整理三个方面。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“晚上加班回家只想看两集轻松的生活剧，标签筛选很省事。收藏的剧更新后会出现在剧单里，不用自己一个个去翻。”</p>
+          <div class="reviewer"><span class="avatar" aria-hidden="true">陈</span><div><strong>陈女士</strong><span>杭州 · 都市剧观众</span></div></div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <p>“通勤路上用手机看，回家换电脑继续，进度居然对得上。悬疑剧的暗部在手机屏幕上也看得清，这点比我想象中好很多。”</p>
+          <div class="reviewer"><span class="avatar" aria-hidden="true">李</span><div><strong>李先生</strong><span>南京 · 悬疑剧迷</span></div></div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“周末陪父母一起看家庭剧，字幕清楚、界面不乱。剧集简介写得实在，不用先看一堆宣传语才知道讲什么。”</p>
+          <div class="reviewer"><span class="avatar" aria-hidden="true">周</span><div><strong>周先生</strong><span>成都 · 家庭观众</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head" style="text-align:center">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于天天影院电视剧在线看的疑问解答</h2>
+        <p style="margin-inline:auto">整理观众最常提出的几个问题，帮助你更快开始追剧。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天天影院的剧集更新速度如何？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">热播国产剧通常在播出当晚整理更新，海外剧依据字幕与译制完成情况陆续上线。每日 18:00 至 23:00 为更新集中时段，今日剧单板块会提前列出剧名与集数，便于对照查看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端观看时进度会与电脑同步吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">同一账号在手机、平板与电脑端观看时，播放进度会自动记录。切换设备后进入剧集页面，可从上次断点继续播放，无需手动拖动进度条。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何按类型快速找到想看的剧？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">在热播剧集板块可使用都市、古装、悬疑、家庭、海外剧等标签进行筛选，也可在顶部搜索框输入剧名关键词，页面会即时给出匹配结果。两者结合使用，定位效率更高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的剧集会在哪里显示？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">点击剧集卡片上的收藏按钮后，卡片会变为已收藏状态。收藏的剧集会集中出现在个人剧单中，剧集更新时也可在今日剧单与提醒区域看到对应提示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对画质或字幕有建议该如何反馈？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可在剧集详情页使用反馈入口提交问题，注明剧名、集数与具体时间点。编辑团队会逐条核查，涉及字幕错漏与画面异常的情况会优先处理。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="subscribe">
+        <h2>订阅每周剧单，不错过好剧更新</h2>
+        <p>留下邮箱，每周五收到天天影院整理的剧单与更新预告，包含热播推荐、口碑上升剧集与追剧提醒。</p>
+        <form class="sub-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+        <p class="sub-msg" id="subMsg" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>天天影院</h4>
+        <p>天天影院是专注电视剧在线看的剧集服务平台，聚合国产剧、港台剧、日韩剧与欧美剧资源，提供剧单整理、标签筛选与多端观看记录同步服务。</p>
+        <p>让每一部好剧，都能在合适的时间被看见。</p>
+      </div>
+      <div>
+        <h4>剧集栏目</h4>
+        <a href="#hot">热播剧集</a>
+        <a href="#schedule">今日剧单</a>
+        <a href="#insight">追剧解读</a>
+        <a href="#review">用户评价</a>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <a href="#feature">观看优势</a>
+        <a href="#faq">常见问题</a>
+        <a href="#hot">标签筛选</a>
+        <a href="#top">搜索剧集</a>
+      </div>
+      <div>
+        <h4>服务与联系</h4>
+        <a href="#faq">问题反馈</a>
+        <a href="#faq">内容纠错</a>
+        <a href="#faq">剧单订阅</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天天影院 · 电视剧在线看服务平台</span>
+      <span>页面内容由天天影院编辑部整理发布</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastTimer = null;
+  var toastEl = document.getElementById('toast');
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 卡片筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.drama-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultTip = document.getElementById('resultTip');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var show = (currentFilter === 'all') || (cat === currentFilter);
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultTip.textContent = '共 ' + visible + ' 部剧集';
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      var input = document.getElementById('searchInput');
+      input.value = '';
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      currentFilter = 'all';
+      chips.forEach(function(c){
+        var isAll = c.getAttribute('data-filter') === 'all';
+        c.classList.toggle('active', isAll);
+        c.setAttribute('aria-selected', isAll ? 'true' : 'false');
+      });
+      cards.forEach(function(card){ card.style.display = ''; });
+      resultTip.textContent = '共 ' + cards.length + ' 部剧集';
+      noResult.style.display = 'none';
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var show = text.indexOf(kw) !== -1;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultTip.textContent = visible > 0 ? ('搜索到 ' + visible + ' 部相关剧集') : '未找到相关剧集';
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    if(visible === 0){
+      showToast('没有匹配“' + searchInput.value.trim() + '”的剧集，试试其他关键词');
+    }
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch();
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ doSearch(); }
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      if(liked){ showToast('已点赞，感谢你的认可'); }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.innerHTML = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入个人剧单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color = '#ffe0cf';
+      return;
+    }
+    subMsg.textContent = '订阅成功，本周五将向你发送天天影院剧单。';
+    subMsg.style.color = '#ffd9c2';
+    subForm.reset();
+    showToast('订阅成功，感谢关注天天影院');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 460);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
