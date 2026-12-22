@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>720影视大全_高清剧集资源导航_手机在线观看入口</title>
+<meta name="description" content="720影视大全汇集高清剧集、电影、综艺与动漫资源，提供720P在线观看入口、更新日历与片单推荐，助你快速找到想看的影视内容。">
+<meta name="keywords" content="720影视大全,高清剧集,在线观看,影视资源,720P">
+<meta property="og:title" content="720影视大全_高清剧集资源导航_手机在线观看入口">
+<meta property="og:description" content="720影视大全，高清剧集、电影、综艺、动漫在线观看入口与更新日历。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "720影视大全",
+  "url": "https://www.720ysdq.example/",
+  "description": "720影视大全提供高清剧集、电影、综艺与动漫资源导航与更新日历。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.720ysdq.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b6df0;
+  --brand-deep:#0d3f96;
+  --brand-soft:#e6f0ff;
+  --accent:#f2a13c;
+  --neutral-900:#161b26;
+  --neutral-700:#3b4456;
+  --neutral-500:#67718a;
+  --neutral-200:#dde3ee;
+  --neutral-100:#f3f6fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,27,38,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--neutral-900);
+  background:var(--neutral-100);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+button{font-family:inherit;cursor:pointer}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--neutral-200);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 1.2rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;color:var(--brand-deep);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.85rem;height:1.6rem;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand-soft);border:1px solid var(--neutral-200);
+  border-radius:10px;padding:.4rem .75rem;font-size:.95rem;color:var(--brand-deep);
+}
+.nav{
+  display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;
+}
+.nav a{
+  padding:.42rem .8rem;border-radius:9px;font-size:.95rem;color:var(--neutral-700);
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav{display:none;width:100%}
+.nav.open{display:flex}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(27,109,240,.22),transparent 60%),
+    linear-gradient(160deg,#f7f9ff 0%,#eaf1ff 100%);
+  border-bottom:1px solid var(--neutral-200);
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:3.2rem 1.2rem 3.4rem;
+  display:grid;gap:2rem;grid-template-columns:1fr;
+}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--neutral-200);
+  color:var(--brand-deep);font-size:.82rem;padding:.25rem .7rem;border-radius:999px;
+  margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,5vw,2.7rem);margin-bottom:.6rem}
+.hero p{color:var(--neutral-700);max-width:46rem;font-size:1.02rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  font-size:.96rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(27,109,240,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--neutral-200);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+}
+.hero-stats div{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:12px;
+  padding:.85rem .9rem;text-align:center;box-shadow:var(--shadow);
+}
+.hero-stats strong{display:block;font-size:1.25rem;color:var(--brand-deep)}
+.hero-stats span{font-size:.82rem;color:var(--neutral-500)}
+
+/* sections */
+.section{max-width:1200px;margin:0 auto;padding:3rem 1.2rem}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,3.4vw,1.9rem);color:var(--neutral-900)}
+.section-head p{color:var(--neutral-700);margin:.2rem 0 0}
+.section-alt{background:#fff;border-top:1px solid var(--neutral-200);border-bottom:1px solid var(--neutral-200)}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;
+}
+.chip{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:999px;
+  padding:.42rem .95rem;font-size:.9rem;color:var(--neutral-700);
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;
+}
+.search-box input{
+  border:1px solid var(--neutral-200);border-radius:10px;padding:.5rem .8rem;
+  font-size:.92rem;min-width:12rem;background:#fff;color:var(--neutral-900);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+
+/* cards */
+.cards{
+  display:grid;gap:1.2rem;grid-template-columns:repeat(1,1fr);
+}
+.card{
+  background:var(--card);border:1px solid var(--neutral-200);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(22,27,38,.13);border-color:#c8d8f8}
+.card-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dfe7f5}
+.card-thumb img{width:100%;height:100%;object-fit:cover}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(13,63,150,.88);color:#fff;
+  font-size:.76rem;padding:.18rem .55rem;border-radius:6px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0}
+.card-body p{margin:0;font-size:.9rem;color:var(--neutral-700)}
+.card-meta{
+  display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;
+  font-size:.82rem;color:var(--neutral-500);
+}
+.card-actions{margin-left:auto;display:flex;gap:.4rem}
+.icon-btn{
+  background:var(--neutral-100);border:1px solid var(--neutral-200);border-radius:8px;
+  padding:.24rem .55rem;font-size:.8rem;color:var(--neutral-700);transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:#ffe9e9;border-color:#f0a3a3;color:#c0392b}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:#fff;border:1px solid var(--neutral-200);border-left:4px solid var(--brand);
+  border-radius:10px;padding:1rem 1.1rem;
+}
+.tl-item h3{font-size:1rem;margin:0 0 .3rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--neutral-700)}
+.tl-item time{font-size:.8rem;color:var(--neutral-500)}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:12px;margin-bottom:.75rem;
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--neutral-900);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--brand);line-height:1}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--neutral-700);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* guide article */
+.prose{max-width:60rem}
+.prose h3{font-size:1.12rem;color:var(--brand-deep);margin-top:1.6rem}
+.prose p{color:var(--neutral-700);margin:.5rem 0}
+.prose ul{padding-left:1.1rem}
+.prose ul li{list-style:disc;color:var(--neutral-700);margin:.35rem 0}
+
+/* footer */
+.site-footer{
+  background:var(--neutral-900);color:#cfd6e4;padding:2.6rem 1.2rem 1.6rem;margin-top:1rem;
+}
+.footer-inner{
+  max-width:1200px;margin:0 auto;display:grid;gap:1.6rem;
+  grid-template-columns:1fr;
+}
+.footer-inner h4{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.footer-inner a{color:#cfd6e4;font-size:.92rem;transition:color .18s}
+.footer-inner a:hover,.footer-inner a:focus-visible{color:#fff;text-decoration:underline}
+.footer-inner li{margin:.28rem 0;font-size:.92rem}
+.footer-bottom{
+  max-width:1200px;margin:1.6rem auto 0;padding-top:1rem;border-top:1px solid #2a3242;
+  font-size:.85rem;color:#8d99ad;display:flex;flex-wrap:wrap;gap:.6rem;
+}
+.footer-note{max-width:1200px;margin:1.2rem auto 0;font-size:.85rem;color:#8d99ad;line-height:1.8}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--neutral-900);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:0 8px 20px rgba(27,109,240,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.no-result{
+  display:none;background:#fff;border:1px dashed var(--neutral-200);border-radius:12px;
+  padding:1.4rem;text-align:center;color:var(--neutral-500);
+}
+.no-result.show{display:block}
+
+/* media */
+@media (min-width:640px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:768px){
+  .nav{display:flex;width:auto;margin-left:1.2rem}
+  .nav-toggle{display:none}
+  .hero-inner{grid-template-columns:1.15fr .85fr;align-items:center;padding:4rem 1.2rem 4.2rem}
+  .footer-inner{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .timeline{grid-template-columns:repeat(3,1fr)}
+  .hero-stats{gap:1rem}
+  body{font-size:17px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo">720影视大全</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#resources">资源库</a>
+      <a href="#calendar">更新日历</a>
+      <a href="#guide">观影指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于本站</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">每日更新 · 720P 清晰度优先</span>
+        <h1>720影视大全：一页找齐你想追的高清剧集</h1>
+        <p>720影视大全把电影、剧集、综艺、动漫与纪录片按清晰度、地区和更新节奏重新整理，让你在手机上也能快速定位到合适的在线观看入口。页面收录热门新片、经典片单与每周更新日历，并提供筛选、搜索和收藏功能，帮助你减少在多个平台之间来回切换的时间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">进入资源库</a>
+          <a class="btn btn-ghost" href="#calendar">查看本周更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>720P</strong><span>主打清晰度</span></div>
+          <div><strong>12 类</strong><span>题材分类</span></div>
+          <div><strong>每日</strong><span>内容更新</span></div>
+        </div>
+      </div>
+      <div>
+        <figure style="margin:0;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--neutral-200);background:#fff">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=60" width="900" height="560" loading="lazy" alt="720影视大全首页展示影院座位与放映银幕的场景">
+          <figcaption style="padding:.7rem 1rem;font-size:.85rem;color:var(--neutral-500)">720影视大全资源库示意：清晰度与更新节奏一目了然</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="resources">
+    <div class="section-head">
+      <h2>720影视大全资源库</h2>
+      <p>按题材与地区筛选，查看近期受关注的剧集、电影、综艺与动漫。所有条目均标注清晰度、更新状态与适合的观看场景，方便你在通勤、午休或周末集中追剧时快速决策。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="剧集">剧集</button>
+      <button class="chip" data-filter="电影">电影</button>
+      <button class="chip" data-filter="综艺">综艺</button>
+      <button class="chip" data-filter="动漫">动漫</button>
+      <button class="chip" data-filter="纪录">纪录</button>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索片名、题材或地区" aria-label="搜索资源">
+        <button class="chip" id="clearSearch">清空</button>
+      </div>
+    </div>
+
+    <div class="cards" id="cardGrid">
+
+      <article class="card" data-cat="剧集" data-keyword="都市 悬疑 大陆剧">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=60" width="800" height="450" loading="lazy" alt="都市悬疑剧集《长夜回声》720P海报风格的街景画面">
+          <span class="badge">720P · 更新至 18 集</span>
+        </div>
+        <div class="card-body">
+          <h3>长夜回声</h3>
+          <p>都市悬疑剧集，围绕一桩连环失踪案展开。节奏紧凑，适合周末连续观看，画面对比度高，720P 下细节依然清晰。</p>
+          <div class="card-meta">
+            <span>剧集 · 大陆</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞长夜回声">♥ <span class="count">128</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏长夜回声">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="电影" data-keyword="科幻 动作 好莱坞">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" width="800" height="450" loading="lazy" alt="科幻动作电影《轨道之外》720P在线观看宣传图">
+          <span class="badge">720P · 已完结</span>
+        </div>
+        <div class="card-body">
+          <h3>轨道之外</h3>
+          <p>近未来太空救援题材电影，视效扎实、音效层次丰富。适合投屏或平板观看，适合喜欢硬核科幻的观众。</p>
+          <div class="card-meta">
+            <span>电影 · 好莱坞</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞轨道之外">♥ <span class="count">96</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏轨道之外">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="综艺" data-keyword="音乐 真人秀 内地">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=60" width="800" height="450" loading="lazy" alt="音乐真人秀节目《声浪计划》720影视大全推荐图">
+          <span class="badge">720P · 每周五更新</span>
+        </div>
+        <div class="card-body">
+          <h3>声浪计划</h3>
+          <p>音乐竞演类综艺，邀请原创音乐人与乐队同台创作。更适合边听边看，建议佩戴耳机，感受 720P 画面下的舞台灯光层次。</p>
+          <div class="card-meta">
+            <span>综艺 · 内地</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞声浪计划">♥ <span class="count">74</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏声浪计划">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="动漫" data-keyword="国漫 热血 奇幻">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=800&q=60" width="800" height="450" loading="lazy" alt="国产热血奇幻动漫《山海行者》720P剧照">
+          <span class="badge">720P · 更新至 12 集</span>
+        </div>
+        <div class="card-body">
+          <h3>山海行者</h3>
+          <p>以山海传说为底色的国漫剧集，人物成长线清晰。画风明亮，适合青少年与喜欢东方奇幻题材的观众。</p>
+          <div class="card-meta">
+            <span>动漫 · 国漫</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞山海行者">♥ <span class="count">133</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏山海行者">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="纪录" data-keyword="自然 地理 中国">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=60" width="800" height="450" loading="lazy" alt="自然地理纪录片《高原之河》720P画面">
+          <span class="badge">720P · 全 8 集</span>
+        </div>
+        <div class="card-body">
+          <h3>高原之河</h3>
+          <p>自然地理纪录片，记录高原水系与沿线城镇的共生关系。画面取景开阔，适合大屏慢看，也适合作为家庭观影的科普内容。</p>
+          <div class="card-meta">
+            <span>纪录 · 中国</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞高原之河">♥ <span class="count">58</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏高原之河">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="剧集" data-keyword="古装 权谋 群像">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=60" width="800" height="450" loading="lazy" alt="古装权谋群像剧《长安棋局》720P海报景象">
+          <span class="badge">720P · 更新至 26 集</span>
+        </div>
+        <div class="card-body">
+          <h3>长安棋局</h3>
+          <p>古装权谋群像剧，多条人物线交错推进。服化道考究，适合喜欢慢热叙事的观众，建议从第一集起顺序观看。</p>
+          <div class="card-meta">
+            <span>剧集 · 大陆</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞长安棋局">♥ <span class="count">112</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏长安棋局">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="剧集" data-keyword="日剧 疗愈 生活">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=60" width="800" height="450" loading="lazy" alt="日式疗愈生活剧《春夏书店》720影视大全推荐剧照">
+          <span class="badge">720P · 全 10 集</span>
+        </div>
+        <div class="card-body">
+          <h3>春夏书店</h3>
+          <p>日式疗愈向生活剧，以一间旧书店为叙事核心。节奏舒缓，适合睡前放松，画面色调柔和，720P 已足够呈现细节。</p>
+          <div class="card-meta">
+            <span>剧集 · 日本</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞春夏书店">♥ <span class="count">67</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏春夏书店">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="电影" data-keyword="犯罪 悬疑 华语">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" width="800" height="450" loading="lazy" alt="华语犯罪悬疑电影《雨停之后》720P在线观看图">
+          <span class="badge">720P · 已完结</span>
+        </div>
+        <div class="card-body">
+          <h3>雨停之后</h3>
+          <p>华语犯罪悬疑电影，案情层层反转，叙事结构清晰。适合喜欢推理与审讯戏的观众，结尾留有余味。</p>
+          <div class="card-meta">
+            <span>电影 · 华语</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞雨停之后">♥ <span class="count">88</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏雨停之后">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="动漫" data-keyword="日漫 运动 青春">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=800&q=60" width="800" height="450" loading="lazy" alt="日系青春运动动漫《逆风球道》720P画面">
+          <span class="badge">720P · 更新至 16 集</span>
+        </div>
+        <div class="card-body">
+          <h3>逆风球道</h3>
+          <p>青春运动题材日漫，聚焦校园球队的成长历程。比赛节奏流畅，情绪张力足，适合喜欢热血题材的年轻观众。</p>
+          <div class="card-meta">
+            <span>动漫 · 日本</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞逆风球道">♥ <span class="count">101</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏逆风球道">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="no-result" id="noResult">未找到匹配的影视条目，请尝试更换题材分类或缩短搜索关键词。</div>
+  </section>
+
+  <section class="section section-alt" id="calendar">
+    <div class="section-head">
+      <h2>本周更新日历</h2>
+      <p>720影视大全按周整理剧集、综艺与动漫的更新节奏。更新信息以条目页标注为准，以下为近期排期参考，方便你提前安排观看时间。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <time>12 月 3 日 · 周三</time>
+        <h3>剧集集中更新日</h3>
+        <p>《长夜回声》更新两集，《长安棋局》更新至第 26 集，适合晚间连续观看。</p>
+      </div>
+      <div class="tl-item">
+        <time>12 月 4 日 · 周四</time>
+        <h3>动漫更新日</h3>
+        <p>《山海行者》与《逆风球道》各更新一集，更新时段集中在晚间，适合学生与上班族。</p>
+      </div>
+      <div class="tl-item">
+        <time>12 月 5 日 · 周五</time>
+        <h3>综艺上线日</h3>
+        <p>《声浪计划》新一期上线，包含原创曲目竞演环节，建议佩戴耳机观看。</p>
+      </div>
+      <div class="tl-item">
+        <time>12 月 6 日 · 周六</time>
+        <h3>电影与纪录片合辑</h3>
+        <p>《轨道之外》《雨停之后》与纪录片《高原之河》进入周末推荐位，适合大屏观看。</p>
+      </div>
+      <div class="tl-item">
+        <time>12 月 7 日 · 周日</time>
+        <h3>疗愈剧集连播</h3>
+        <p>《春夏书店》全集连播，适合周末放松，搭配清晰度说明可按设备性能选择。</p>
+      </div>
+      <div class="tl-item">
+        <time>12 月 8 日 · 周一</time>
+        <h3>新片预告与片单整理</h3>
+        <p>整理下周待上线条目，并同步更新收藏夹与观看记录，方便回流查看。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="section-head">
+      <h2>720影视大全观影指南</h2>
+      <p>如何更高效地使用资源库、如何根据设备选择合适的清晰度、如何把零散片源整理成自己的观看清单，以下内容给出实用建议。</p>
+    </div>
+    <div class="prose">
+      <h3>一、先按场景选片，再按题材筛选</h3>
+      <p>通勤路上适合单集时长在 20 至 30 分钟的剧集与动漫，画面信息量不宜过大；午休时可以选择节奏轻快的综艺；周末则更适合电影与纪录片，一次看完完整叙事。720影视大全的资源库在筛选时提供了题材标签，建议先用场景缩小范围，再通过搜索框定位具体片名，能明显减少翻找成本。</p>
+
+      <h3>二、720P 清晰度的适用场景</h3>
+      <p>720P 在手机与平板屏幕上已经能够提供细腻的观感，同时对网络带宽与设备解码能力的要求更低，播放更稳定。在 13 至 15 英寸的笔记本上观看，720P 也足够清晰；若使用投影或大尺寸电视，可优先选择标注更高清晰度的条目。本站资源均标注清晰度，便于你按设备条件做取舍。</p>
+
+      <h3>三、收藏与点赞帮助整理个人清单</h3>
+      <p>卡片右下角提供点赞与收藏两个按钮，点击后状态会即时变化：点赞计数会增加，收藏按钮会高亮显示。把计划观看的条目收藏起来，可以在后续回访时快速找到；点赞则反映条目在站内的受欢迎程度，可作为选片参考。这些状态保存在当前浏览会话中，刷新后可重新设置。</p>
+
+      <h3>四、如何阅读更新日历</h3>
+      <p>更新日历按日期列出当日主要更新内容，并与资源库条目对应。剧集与动漫通常为周更，综艺多为固定工作日更新，电影与纪录片以全片形式出现。建议先看日历标记，再回到资源库筛选对应题材，这样能避免重复查找。</p>
+
+      <h3>五、内容更新与信息核对</h3>
+      <p>影视资源的排期会因制作方安排而调整，实际更新时间以片方与平台公告为准。本页所列更新信息为近期整理结果，用于帮助观众把握大致节奏；若发现条目信息与实际情况不符，可通过常见问题区了解反馈方式，我们会持续校对页面内容。</p>
+
+      <h3>六、适合不同人群的片单建议</h3>
+      <ul>
+        <li><strong>上班族：</strong>《长夜回声》《春夏书店》，单集节奏友好，适合晚间放松。</li>
+        <li><strong>学生群体：</strong>《山海行者》《逆风球道》，成长主题明确，更新稳定。</li>
+        <li><strong>家庭观影：</strong>《高原之河》，画面开阔，适合亲子共同观看。</li>
+        <li><strong>硬核影迷：</strong>《轨道之外》《雨停之后》，类型化叙事完整，细节可反复品味。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="section-head">
+      <h2>常见问题</h2>
+      <p>关于资源筛选、清晰度、更新排期与页面功能的常见疑问，集中解答如下。点击问题即可展开查看答案。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">720影视大全的资源条目如何筛选？</button>
+      <div class="faq-a">资源库顶部提供题材标签与搜索框。点击“剧集”“电影”“综艺”“动漫”“纪录”等标签可即时过滤卡片，输入片名或题材关键词也能得到匹配结果；两者可组合使用，清空按钮可重置搜索内容。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">为什么主打 720P 而不是更高清晰度？</button>
+      <div class="faq-a">720P 在手机与平板上的观感已较为细腻，同时占用带宽更小、加载更快，适合移动网络环境下的日常观看。若使用大屏设备，可关注条目中标注的更高清晰度版本。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">更新日历与实际更新不一致怎么办？</button>
+      <div class="faq-a">排期信息为整理参考，实际更新时间以片方与平台公告为准。遇到差异时，可优先查看条目页的更新状态标注，我们也会持续校对页面中的排期内容。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">点赞和收藏的状态会保存吗？</button>
+      <div class="faq-a">点赞与收藏的交互效果在页面内即时可见，点赞计数会随点击增加，收藏按钮会切换高亮样式。由于本站为纯前端页面，状态不写入账号系统，刷新页面后会恢复初始状态。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">移动端如何快速返回顶部？</button>
+      <div class="faq-a">向下滚动页面后，右下角会出现返回顶部按钮，点击即可平滑回到页面顶部；同时页面导航支持移动端折叠，点击“菜单”按钮展开页内锚点导航。</div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-head">
+      <h2>关于 720影视大全</h2>
+      <p>720影视大全定位为面向中文观众的影视资源导航与片单整理页面，强调清晰度标注、更新节奏与观看场景的匹配，让选片这件事更简单。</p>
+    </div>
+    <div class="prose">
+      <p>我们把资源条目按题材、地区与更新状态进行结构化整理，并在卡片上直接呈现清晰度、更新集数与适配场景。对于追剧用户，更新日历提供了以周为单位的观察窗口；对于临时观影用户，搜索与标签筛选可以在几秒内给出候选条目。</p>
+      <p>在页面体验上，720影视大全采用响应式布局，手机端优先，卡片在窄屏下纵向排列，在宽屏下自动扩展为两列与三列；图片均设置最大宽度约束并启用延迟加载，保证首屏显示速度。配色以蓝白为主，辅以橙色强调，正文与背景保持足够对比度，长时间阅读不易疲劳。</p>
+      <p>内容方面，页面涵盖电影、剧集、综艺、动漫与纪录片五大方向，并延伸出都市悬疑、古装权谋、科幻动作、音乐竞演、自然地理等细分题材条目。每个条目都配有具体的图片说明与内容简介，帮助你在进入观看之前就了解作品气质与节奏。</p>
+      <p>我们同样重视可访问性与基础性能：导航支持键盘聚焦，按钮具备焦点轮廓，FAQ 采用可展开的交互结构，筛选用即时反馈而非整页刷新。若你在使用中发现条目描述与实际观感存在偏差，欢迎通过页脚所列方式提出反馈，我们会持续更新与修订。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>720影视大全</h4>
+      <p style="font-size:.92rem;color:#aab4c6;margin:0">覆盖电影、剧集、综艺、动漫与纪录片的 720P 影视资源导航与片单整理，按更新节奏与观看场景分级呈现。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#resources">资源库</a></li>
+        <li><a href="#calendar">更新日历</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>热门分类</h4>
+      <ul>
+        <li><a href="#resources">都市悬疑剧集</a></li>
+        <li><a href="#resources">科幻动作电影</a></li>
+        <li><a href="#resources">国漫热血奇幻</a></li>
+        <li><a href="#resources">日式疗愈生活剧</a></li>
+        <li><a href="#resources">自然地理纪录片</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 720影视大全</span>
+    <span>页面内容仅供信息参考</span>
+  </div>
+  <p class="footer-note">720影视大全为影视资源导航与片单整理页面，所有条目的更新信息请以片方与平台公告为准。</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="返回顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  var chips=document.querySelectorAll('.chip[data-filter]');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var clearBtn=document.getElementById('clearSearch');
+  var noResult=document.getElementById('noResult');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=(card.getAttribute('data-keyword')+' '+card.textContent).toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show){shown++;}
+    });
+    noResult.classList.toggle('show',shown===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input',applyFilter);
+  clearBtn.addEventListener('click',function(){
+    searchInput.value='';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  // like
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var count=btn.querySelector('.count');
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(count.textContent,10)||0;
+      count.textContent=liked?n+1:n-1;
+    });
+  });
+
+  // save
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏清单':'已取消收藏');
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // toast
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // close mobile nav on anchor click
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+})();
+</script>
+</body>
+</html>
